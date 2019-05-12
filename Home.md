@@ -7,5 +7,4 @@ This project was started by the Canada School of Public Service as part of our e
 This wiki just serves as a place to record ideas, problems ect. Please note the contents of this wiki are not officially sponsored by the Canada School and should not be taken as any decision point. Should you have any questions or concerns please don't hesitate to contact me on [twitter](https://twitter.com/thenextmusk) or by [email](mailto:omar.nasr@canada.ca).
 
 Yours Truly,
-
 Omar Nasr
